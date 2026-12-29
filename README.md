@@ -1,11 +1,11 @@
 # THE-END-dot.github.io
- gem install bundler jekyll
+ ~$gem install bundler jekyll
 
-  jekyll new my-awesome-site
+  ~$jekyll new my-awesome-site
 
-  cd my-awesome-site
+  ~$cd my-awesome-site
 
-  bundle exec jekyll serve
+ ~/my-awesome-site$bundle exec jekyll serve
 <!DOCTYPE html>
 <html>
   <head>
